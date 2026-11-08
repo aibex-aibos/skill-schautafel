@@ -1,0 +1,11 @@
+name: skill-schautafel
+version: 0.1.0
+type: skill
+description: "Schautafel: erklärende Übersichtsgrafik zu Themen in zwölf Stilen und frei wählbarer Kachelmatrix, als Bild über skill-image-generation"
+license: Apache-2.0
+requires:
+  aios: ">=0.6,<0.7"
+depends:
+  skill-image-generation: "~=0.1.1"
+contents:
+  skills: [schautafel]
