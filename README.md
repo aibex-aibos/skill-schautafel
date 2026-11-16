@@ -1,12 +1,12 @@
 # skill-schautafel
 
-Paket von AIbex AIOS mit dem Skill `schautafel`, Version 0.1.0.
+Paket von AIbex AIBOS mit dem Skill `schautafel`, Version 0.2.0.
 
 Der Skill macht aus einem oder mehreren Themen eine **Schautafel**: eine erklärende Übersichtsgrafik mit Banner-Headline, Kacheln und einer Fußformel aus drei Wörtern. Er plant die Tafel mit dir als Gliederung, schreibt ein Prompt-Memo nach `@Prompt/` und übergibt es an den Skill `image-generation` (Paket `skill-image-generation`). Dieser lässt das Bild von Codex erzeugen, legt es mit derselben Nummer in `@Image/` ab, prüft es und zeigt es im Chat.
 
 ## Voraussetzungen
 
-- ein Projekt in einem mit AIbex AIOS v0.6 aktivierten Vault (ein Ordner mit `@/`);
+- ein Projekt in einem an AIbex AIBOS v0.7 gebundenen Vault (ein Ordner mit `@/`);
 - `skill-image-generation` 0.1.x; es wird beim Holen als Abhängigkeit mitgeholt;
 - für das automatische Erzeugen: die **ChatGPT-App** für macOS mit Codex (oder `codex` im `PATH`), angemeldet, mit eingeschalteter Bildgenerierung. Ohne Codex gilt die **Übergabe von Hand**: Du bekommst den Prompt in einer Kopierbox, erzeugst das Bild in ChatGPT und legst es in `@Image/` ab.
 
@@ -15,7 +15,7 @@ Jedes Bild verbraucht Kontingent des ChatGPT-Plans.
 ## Holen
 
 ```bash
-aios --fetch skill-schautafel
+aibos --fetch skill-schautafel
 ```
 
 Der Skill ist ab dem nächsten Chat verfügbar.

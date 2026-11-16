@@ -1,6 +1,6 @@
 ---
 name: schautafel
-version: 0.1.0
+version: 0.2.0
 description: >
   Erstellt eine Schautafel: eine erklärende Übersichtsgrafik zu einem oder mehreren Themen mit
   Banner-Headline, Kacheln und Fußformel, in einem von zwölf Stilen (neo, classic, sepia, atlas,
@@ -30,7 +30,7 @@ Lies `stile.md`, sobald du einen Stil brauchst (Stilabfrage, Selbstwahl, Prompt)
 
 **Stilabfrage** („Welche Stile werden unterstützt?", „Welche Stile gibt es?", „Stilliste"): Antworte nur mit der Liste aus `stile.md`, *Übersicht*, eine Zeile je Stil in der Form „`<stil>` — <Liste>", in der Reihenfolge der Tabelle. Keine Tafel, kein Prompt, keine weitere Erklärung. Ende.
 
-**Fehlt `<P>/@/`:** nichts anlegen. Melde: „Schautafeln entstehen in einem AIOS-Projekt (Ordner mit `@/`), weil Prompt-Memo und Bild in `@Prompt/` und `@Image/` liegen. Soll ich diesen Ordner mit `/aios-init` initialisieren?" Ende.
+**Fehlt `<P>/@/`:** nichts anlegen. Melde: „Schautafeln entstehen in einem AIBOS-Projekt (Ordner mit `@/`), weil Prompt-Memo und Bild in `@Prompt/` und `@Image/` liegen. Soll ich diesen Ordner mit `/aibos-init` initialisieren?" Ende.
 
 Sonst lies aus der Anfrage (alles außer den Themen ist optional):
 
