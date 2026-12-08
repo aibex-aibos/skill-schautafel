@@ -1,6 +1,6 @@
 ---
 name: schautafel
-version: 0.2.0
+version: 0.2.1
 description: >
   Erstellt eine Schautafel: eine erklärende Übersichtsgrafik zu einem oder mehreren Themen mit
   Banner-Headline, Kacheln und Fußformel, in einem von zwölf Stilen (neo, classic, sepia, atlas,

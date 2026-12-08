@@ -1,6 +1,6 @@
 # skill-schautafel
 
-Paket von AIbex AIBOS mit dem Skill `schautafel`, Version 0.2.0.
+Paket von AIbex AIBOS mit dem Skill `schautafel`, Version 0.2.1.
 
 Der Skill macht aus einem oder mehreren Themen eine **Schautafel**: eine erklärende Übersichtsgrafik mit Banner-Headline, Kacheln und einer Fußformel aus drei Wörtern. Er plant die Tafel mit dir als Gliederung, schreibt ein Prompt-Memo nach `@Prompt/` und übergibt es an den Skill `image-generation` (Paket `skill-image-generation`). Dieser lässt das Bild von Codex erzeugen, legt es mit derselben Nummer in `@Image/` ab, prüft es und zeigt es im Chat.
 
