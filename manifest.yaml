@@ -1,5 +1,5 @@
 name: skill-schautafel
-version: 0.2.1-rc1
+version: 0.2.1
 type: skill
 description: "Schautafel: erklärende Übersichtsgrafik zu Themen in zwölf Stilen und frei wählbarer Kachelmatrix, als Bild über skill-image-generation"
 license: Apache-2.0
